@@ -6,7 +6,7 @@ Phyllotaxis or phyllotaxy is the arrangement of leaves on a plant stem. Phyllota
 ![Phyllotaxis on plant](https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Aloe_polyphylla_1.jpg/275px-Aloe_polyphylla_1.jpg)
 
 ### How We Made It:
-We used the phyllotaxis formula (found [here](http://algorithmicbotany.org/papers/abop/abop-ch4.pdf)) to recreate the effect of phyllotaxis.
+We used the phyllotaxis formula (found [here](http://algorithmicbotany.org/papers/abop/abop-ch4.pdf)) to recreate the effect of phyllotaxis. We used Dan Shiffman's code where he translated the formula into processing.
 
 ### Original program:
 This is the original program made by Dan Shiffman. The code can be found [here.](https://github.com/kwood3/PhyllotaxisCodingChallenge/blob/master/ShiffmansCode.pde)
