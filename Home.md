@@ -11,18 +11,20 @@ We used the phyllotaxis formula (found [here](http://algorithmicbotany.org/paper
 ### Original program:
 This is the original program made by Dan Shiffman. The code can be found [here.](https://github.com/kwood3/PhyllotaxisCodingChallenge/blob/master/ShiffmansCode.pde)
 
-![Dan Shiffmans Phyllotaxis Gif](https://github.com/kwood3/PhyllotaxisCodingChallenge/blob/master/PhyllotaxisGifs/ShiffmanPhyllotaxis.gif)
+![Dan Shiffman's Phyllotaxis Gif](https://github.com/kwood3/PhyllotaxisCodingChallenge/blob/master/PhyllotaxisGifs/ShiffmanPhyllotaxis.gif)
 
 ### Our Spinoffs:
 #### Koby's:
-I was able to modify the original code to make it object oriented. I made a phyllotaxis class, This allows me to call the class multiple times to display multiple phyllotaxis on the screen. The code can be found [here.](https://github.com/kwood3/PhyllotaxisCodingChallenge/tree/master/Phyllotaxis_Koby/main/main)
+I was able to modify the original code to make it object-oriented. I made a phyllotaxis class, This allows me to call the class multiple times to display multiple phyllotaxis on the screen. The code can be found [here.](https://github.com/kwood3/PhyllotaxisCodingChallenge/tree/master/Phyllotaxis_Koby/main/main)
 
 **(Studders because its a gif, looks a lot smoother in processing.)**
 
 ![Kobys Phyllotaxis Gif](https://github.com/kwood3/PhyllotaxisCodingChallenge/blob/master/PhyllotaxisGifs/KobyPhyllotaxis.gif)
 
 #### Mike's:
+I changed the colours to black and white. I also made the phyllotaxis follow my mouse. The code can be found [here.](https://github.com/kwood3/PhyllotaxisCodingChallenge/tree/master/Phyllotaxis_Mike)
 
+![Mike's Phyllotaxis Gif](https://github.com/kwood3/PhyllotaxisCodingChallenge/blob/master/PhyllotaxisGifs/MikePhyllotaxis.gif)
 
 #### Matt's:
 
