@@ -27,7 +27,7 @@ I changed the colours to black and white. I also made the phyllotaxis follow my 
 ![Mike's Phyllotaxis Gif](https://github.com/kwood3/PhyllotaxisCodingChallenge/blob/master/PhyllotaxisGifs/MikePhyllotaxis.gif)
 
 #### Matt's:
-
+![](https://github.com/kwood3/PhyllotaxisCodingChallenge/blob/master/PhyllotaxisGifs/MattPhyllotaxis.gif?raw=true)
 
 ### Coding Train's Original video
 https://www.youtube.com/watch?v=KWoJgHFYWxY 
